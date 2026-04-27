@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Osaamisen arviointi</title>
+    <style>
+
+        .btn {
+            display: inline-block;
+            background-color: #3498db;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: background 0.3s ease;
+        }
+
+        nav {
+            background-color: #2c3e50;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+        .btn:hover {
+            background-color: #2980b9;
+        }
+
+        .btn-active {
+            background-color: #27ae60; 
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            color: #333;
+            background-color: #f4f7f6;
+        }
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+        }
+        h2 {
+            font-size: 1.2rem;
+            color: #444;
+            margin-top: 25px;
+        }
+        .grade-box {
+            background: #e8f4fd;
+            border-left: 5px solid #3498db;
+            padding: 15px;
+            margin: 10px 0;
+        }
+        .highlight {
+            font-weight: bold;
+            color: #2980b9;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="osaamisen-arviointi.html" class="btn btn-active">Arviointi</a>
+        <a href="Tutkinnon-muodostuminen.html" class="btn">Muodostuminen</a>
+        <a href="Tutkinnonosat.html" class="btn">Tutkinnonosat</a>
+        <a href="etusivu.html" class="btn">Etusivu</a>
+        <a href="kriteerit.html" class="btn">Kriteerit</a>
+    </nav>
+
+    <div class="container">
+        <h1>Osaamisen arviointi</h1>
+
+        <p>Ammatilliset tutkinnon osat arvioidaan asteikolla <span class="highlight">1-5</span> tutkinnon osan ammattitaitovaatimusten ja arviointikriteerien mukaisesti. Opiskelijan osaaminen arvioidaan tutkinnon osittain.</p>
+        
+        <p>Tutkinnon osan arvosana määräytyy sen mukaan, mille arviointiasteikon tasolle opiskelijan osaaminen kokonaisuutena parhaiten sijoittuu.</p>
+
+        <h2>Yhteisten tutkinnon osien arviointi</h2>
+        <p>Yhteisten tutkinnon osien osa-alueet sekä valinnaiset tutkinnon osat (kuten yritystoiminnan suunnittelu) arvioidaan asteikolla 1-5. Arvosanat <span class="highlight">2</span> ja <span class="highlight">4</span> määräytyvät seuraavasti:</p>
+
+        <div class="grade-box">
+            <strong>Arvosana 2:</strong> Opiskelijan osaamisen taso ylittää selkeästi 1-tason, mutta ei yllä 3-tasolle.
+        </div>
+
+        <div class="grade-box">
+            <strong>Arvosana 4:</strong> Opiskelijan osaamisen taso ylittää selkeästi 3-tason, mutta ei yllä 5-tasolle.
+        </div>
+    </div>
+
+</body>
+</html>
